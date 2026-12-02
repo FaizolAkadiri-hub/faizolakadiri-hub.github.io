@@ -1,0 +1,29 @@
+theme,item,statement,strongly_agree,agree,disagree,strongly_disagree,total,source_table,variable,matches_thesis,agreement_pct
+Breastfeeding,1,Exclusive breastfeeding for the first six months is essential for preventing malnutrition in children under five years,296,106,18,2,422,4,breastfee1,True,95.26
+Breastfeeding,2,Mothers in my community are well-informed about the benefits of exclusive breastfeeding,72,302,40,8,422,4,breastfee2,True,88.63
+Breastfeeding,3,I believe that children who are not exclusively breastfed are more likely to suffer from malnutrition,170,212,31,9,422,4,breastfee3,True,90.52
+Breastfeeding,4,It is difficult for mothers to exclusively breastfeed for the first six months due to work or other commitments,224,185,7,6,422,4,breastfee4,True,96.92
+Socioeconomic status,1,Economic constraints make it challenging to provide nutritious food for my child,155,221,28,18,422,5,socio_economy1,True,89.1
+Socioeconomic status,2,Children from low-income families are at a higher risk of malnutrition.,200,154,28,40,422,5,socio_economy2,True,83.89
+Socioeconomic status,3,Financial support programmes significantly help in improving child nutrition in low-income families,263,136,15,8,422,5,socio_economy3,True,94.55
+Socioeconomic status,4,My economic status does not impact the quality of nutrition I can provide to my child.,105,147,120,50,422,5,socio_economy4,True,59.72
+Maternal education,1,A higher level of maternal education contributes to better child nutrition,142,222,31,27,422,6,education1,True,86.26
+Maternal education,2,I feel well-informed about proper nutrition for my child.,104,256,50,12,422,6,education2,True,85.31
+Maternal education,3,Lack of education among mothers is a major cause of malnutrition in children.,121,228,43,30,422,6,education3,True,82.7
+Maternal education,4,Educational programmes for mothers can significantly reduce the incidence of malnutrition in children,131,273,15,3,422,6,education4,True,95.73
+Recurrent illness,1,Frequent illnesses in children can lead to malnutrition.,106,187,94,35,422,7,illness1,True,69.43
+Recurrent illness,2,My child’s recurrent illnesses negatively impact their nutritional status,137,241,25,19,422,7,illness2,True,89.57
+Recurrent illness,3,Access to healthcare services helps in preventing malnutrition related to recurrent illnesses.,133,212,76,1,422,7,illness3,True,81.75
+Recurrent illness,4,There is a strong link between child health and nutrition in my community,159,216,45,2,422,7,illness4,True,88.86
+Cultural practices,1,Cultural practices in my community affect child feeding practices.,84,152,88,98,422,8,cultur1,True,55.92
+Cultural practices,2,Some cultural beliefs hinder proper child nutrition,94,163,123,42,422,8,cultur2,True,60.9
+Cultural practices,3,I follow cultural practices that impact my child's diet.,86,236,76,24,422,8,cultur3,True,76.3
+Cultural practices,4,Changing certain cultural practices could improve child nutrition in my community,157,215,35,15,422,8,cultur4,True,88.15
+Maternal occupation,1,My occupation allows me enough time to prepare nutritious meals for my child,78,239,52,53,422,9,motheroccup1,True,75.12
+Maternal occupation,2,Working mothers struggle to provide adequate nutrition for their children,112,200,70,40,422,9,motheroccup2,True,73.93
+Maternal occupation,3,There is a support system for working mothers to ensure their children receive proper nutrition,90,220,109,3,422,9,motheroccup3,True,73.46
+Maternal occupation,4,My occupation affects my ability to feed my child properly,152,187,29,54,422,9,motheroccup4,True,80.33
+Pregnancy and lactation nutrition,1,Eating more during pregnancy is important for the baby’s nutrition.,167,183,48,24,422,10,extrafood1,True,82.94
+Pregnancy and lactation nutrition,2,Increasing food intake during lactation positively affects my child’s nutrition,129,244,39,10,422,10,extrafood2,True,88.39
+Pregnancy and lactation nutrition,3,I was able to increase my food intake during pregnancy and lactation,217,194,9,2,422,10,extrafood3,True,97.39
+Pregnancy and lactation nutrition,4,Extra food intake during pregnancy and lactation is not necessary for child nutrition.,230,128,20,44,422,10,extrafood4,True,84.83

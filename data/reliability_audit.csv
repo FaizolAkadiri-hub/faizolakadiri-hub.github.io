@@ -1,0 +1,8 @@
+theme,composite,alpha_raw,sum_matches,mean_matches,rounded_mean_matches,corr_with_sum,stored_values
+Breastfeeding,breast_feed,-0.099,421,0,0,0.999,9 / 10 / 11 / 12 / 13 / 14 / 15 / 16
+Socioeconomic status,socio_economy,0.117,422,0,0,1.0,7 / 8 / 9 / 10 / 11 / 12 / 13 / 14 / 15
+Maternal education,mothers_education,0.466,421,0,0,1.0,6 / 8 / 9 / 10 / 11 / 12 / 13 / 14 / 15
+Recurrent illness,recurent_illness,0.609,422,0,0,1.0,6 / 7 / 9 / 10 / 11 / 12 / 13 / 14 / 15
+Cultural practices,culture,0.486,419,0,0,0.998,7 / 8 / 9 / 10 / 11 / 12 / 13 / 14 / 15 / 16
+Maternal occupation,mothers_occupation,0.583,422,0,0,1.0,6 / 7 / 8 / 9 / 10 / 11 / 12 / 13 / 14 / 15 / 16
+Pregnancy and lactation nutrition,extrafood_pregnancy_lactation,0.467,420,0,0,0.994,6 / 8 / 9 / 10 / 11 / 12 / 13 / 14 / 15 / 16 / 17

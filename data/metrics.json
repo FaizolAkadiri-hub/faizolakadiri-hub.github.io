@@ -1,0 +1,16 @@
+{
+  "n": 422,
+  "variables": 40,
+  "missing": 0,
+  "duplicate_profiles": 62,
+  "item_matches": 28,
+  "demo_matches": 21,
+  "demo_categories": 21,
+  "cross": {
+    "chi2": 14.2342,
+    "p": 0.002603,
+    "dof": 3,
+    "min_expected": 2.773,
+    "cramers_v": 0.1837
+  }
+}

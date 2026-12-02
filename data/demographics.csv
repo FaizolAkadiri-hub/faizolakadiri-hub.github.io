@@ -1,0 +1,22 @@
+dimension,category,code,count,reference_count
+Age Range,Less than 18 years old,1,61,61
+Age Range,18-29 years old,2,103,103
+Age Range,30-39 years old,3,170,170
+Age Range,40 years old and above,4,88,88
+Marital Status,Single,1,35,35
+Marital Status,Married,2,278,278
+Marital Status,Divorce,3,73,73
+Marital Status,Widow,4,36,36
+Educational Level,No formal education,1,65,65
+Educational Level,Primary education,2,104,104
+Educational Level,Secondary education,3,92,92
+Educational Level,Higher education,4,161,161
+Employment Status,Unemployed,1,32,32
+Employment Status,Employed,2,122,122
+Employment Status,Self-employed,3,174,174
+Employment Status,Student,4,94,94
+Monthly Income,"Less than 50,000 CFA",1,92,92
+Monthly Income,"50,000-100,000 CFA",2,72,72
+Monthly Income,"100,001-150,000 CFA",3,96,96
+Monthly Income,"150,001-200,000 CFA",4,74,74
+Monthly Income,"More than 200,000 CFA",5,88,88
